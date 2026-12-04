@@ -1,0 +1,137 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "青虹记账",
+				"enablePullDownRefresh": true,
+				"backgroundTextStyle": "light",
+				"backgroundColor": "#388B85"
+			}
+		},
+		{
+			"path": "pages/statistics/statistics",
+			"style": {
+				"navigationBarTitleText": "统计",
+				"enablePullDownRefresh": true,
+				"backgroundTextStyle": "light",
+				"backgroundColor": "#388B85"
+			}
+		},
+		{
+			"path": "pages/wallet/wallet",
+			"style": {
+				"navigationBarTitleText": "钱包",
+				"enablePullDownRefresh": true,
+				"backgroundTextStyle": "light",
+				"backgroundColor": "#388B85"
+			}
+		},
+		{
+			"path": "pages/user/user",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"enablePullDownRefresh": true,
+				"backgroundTextStyle": "light",
+				"backgroundColor": "#388B85"
+			}
+		},
+		{
+			"path": "pages/transactionDetails/transactionDetails",
+			"style": {
+				"navigationBarTitleText": "账单详情"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "个人资料"
+			}
+		},
+		{
+			"path": "pages/about/about",
+			"style": {
+				"navigationBarTitleText": "关于我们"
+			}
+		},
+		{
+			"path": "pages/addAccount/addAccount",
+			"style": {
+				"navigationBarTitleText": "添加账户"
+			}
+		},
+		{
+			"path": "pages/allRecords/allRecords",
+			"style": {
+				"navigationBarTitleText": "账单"
+			}
+		},
+		{
+			"path": "pages/addRecord/addRecord",
+			"style": {
+				// 默认为新增账单
+				"navigationBarTitleText": "新增账单"
+			}
+		},
+		{
+			"path": "pages/editRecord/editRecord",
+			"style": {
+				"navigationBarTitleText": "编辑账单"
+			}
+		},
+		{
+			"path": "pages/allAccounts/allAccounts",
+			"style": {
+				"navigationBarTitleText": "我的账户"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "青虹记账",
+		"navigationBarBackgroundColor": "#388B85",
+		"backgroundColor": "#388B85"
+		// "navigationStyle": "custom"
+	},
+	"tabBar": {
+		"color": "#999999",
+		"selectedColor": "#2F7E79",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "white",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页",
+				"iconPath": "/static/images/tabBar/home.png",
+				"selectedIconPath": "/static/images/tabBar/home-filled.png"
+			},
+			{
+				"pagePath": "pages/statistics/statistics",
+				"text": "统计",
+				"iconPath": "/static/images/tabBar/statistics.png",
+				"selectedIconPath": "/static/images/tabBar/statistics-filled.png"
+			},
+			{
+				"pagePath": "pages/addRecord/addRecord",
+				"text": "记账",
+				"iconPath": "/static/images/tabBar/addRecord.png",
+				"selectedIconPath": "/static/images/tabBar/addRecord-filled.png"
+			},
+			{
+				"pagePath": "pages/wallet/wallet",
+				"text": "钱包",
+				"iconPath": "/static/images/tabBar/wallet.png",
+				"selectedIconPath": "/static/images/tabBar/wallet-filled.png"
+				
+			},
+			{
+				"pagePath": "pages/user/user",
+				"text": "我的",
+				"iconPath": "/static/images/tabBar/user.png",
+				"selectedIconPath": "/static/images/tabBar/user-filled.png"
+			}
+		]
+		
+	},
+	"uniIdRouter": {}
+}

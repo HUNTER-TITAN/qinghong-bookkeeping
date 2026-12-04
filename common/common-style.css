@@ -1,0 +1,52 @@
+/* 全局公共样式 所有页面都会加载 app.vue里@import/
+ */
+
+view,
+text,
+image,
+button,
+scroll-view {
+	box-sizing: border-box;
+}
+
+page {
+	font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei', sans-serif;
+	color: #333;
+	background-color: #f7f9f9;
+}
+
+.pageBg {
+	width: 100%;
+	min-height: 100vh;
+	background: #388b85;
+}
+
+/* 钱包通用样式 */
+.walLayout {
+	position: relative;
+	width: 100%;
+	min-height: calc(100vh - 85rpx);
+	background: #fff;
+	margin-top: 85rpx;
+	
+	display: flex;
+	flex-direction: column;
+	/* 让子元素横向撑满 */
+	align-items: stretch;
+	border-radius: 90rpx;
+	padding: 0 40rpx 40rpx;
+}
+
+	
+.ellipsis{
+	overflow: hidden;
+	/* 把超出的部分变为省略号 */
+	text-overflow: ellipsis;
+	/* 不强制换行 */
+	white-space: nowrap;
+}
+
+/* 统一等宽数字，避免跳动 */
+.money{
+	font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,9 @@
+{
+	"name": "qinghong-bookkeeping",
+	"version": "1.0.0",
+	"private": true,
+	"description": "青虹记账 - 基于 uni-app + Vue3 + Pinia + unicloud 的个人记账小程序",
+	"dependencies": {
+		"pinia": "^4.0.3"
+	}
+}
