@@ -58,8 +58,6 @@ uniCloud 的 `get()` 一次最多返回 100 条。一开始直接 `get()`，数�
     └── database/       users / records 的 schema
 ```
 
-测试脚本在 `scripts/`，Node 22.6 以上可以直接跑，不依赖任何第三方包。
-
 ## 还没做的
 
 - **没有账号体系**。openid 目前是前端生成的，所以 H5 和微信小程序是两个账号，数据不互通。接 uni-id 才能统一，这是下一步。
@@ -69,4 +67,3 @@ uniCloud 的 `get()` 一次最多返回 100 条。一开始直接 `get()`，数�
 ## 联系我
 在线体验：https://static-mp-f23d7576-9c03-4efb-ad69-19a54ca605d8.next.bspapp.com
 GitHub：https://github.com/HUNTER-TITAN
-邮箱：13352717386@163.com
