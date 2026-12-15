@@ -132,7 +132,7 @@ export const useUserStore = defineStore('user', {
 		async deleteUserData() {
 			await callCloud('deleteUserData')
 			this.resetUser()
-			await this.fetchUserInfo
+			await this.fetchUserInfo()
 		}
 	}
 })

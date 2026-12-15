@@ -116,7 +116,7 @@ export const groupByDate = (list : RecordItem[]) : RecordDateGroup[] => {
 
 // 计算某个账户当前余额
 export const calAccountBalance = (account : AccountItem, list : RecordItem[]) : number => {
-	const related = list.filter(item => item.account = account.name)
+	const related = list.filter(item => item.account === account.name)
 	const { income, expense } = calTotals(related)
 	return Math.round((Number(account.balance || 0) + income - expense) * 100) / 100
 }
